@@ -1,4 +1,4 @@
-# Atividade CSS - 01
+# Exercicio/Desafio CSS feito
 
 Clone este repositório na sua máquina.
 
